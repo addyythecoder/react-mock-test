@@ -1,0 +1,67 @@
+{
+  "users": [
+    {
+      "name": "Aditya Girii",
+      "email": "giriaditya9422@gmail.comm",
+      "phone": "092656559766",
+      "image": "https://images.alphacoders.com/139/1392299.png",
+      "id": 1772255536944,
+      "status": false,
+      "createdAt": "2026-02-28T05:12:16.944Z"
+    },
+    {
+      "name": "Aditya Giri",
+      "email": "giriaditya@gmail.com",
+      "phone": "9517585200",
+      "image": "https://images.alphacoders.com/139/1392299.png",
+      "id": 1772255608811,
+      "status": true,
+      "createdAt": "2026-02-28T05:13:28.811Z"
+    },
+    {
+      "name": "Dakshit Bodar",
+      "email": "aghjdkcabsjk@gmail.com",
+      "phone": "1234567890",
+      "image": "https://images.alphacoders.com/139/1392299.png",
+      "id": 1772255644053,
+      "status": true,
+      "createdAt": "2026-02-28T05:14:04.053Z"
+    },
+    {
+      "name": "Raj",
+      "email": "Raj@gmail.com",
+      "phone": "9876543210",
+      "image": "https://images.alphacoders.com/139/1392299.png",
+      "id": 1772255682659,
+      "status": true,
+      "createdAt": "2026-02-28T05:14:42.659Z"
+    },
+    {
+      "name": "heet",
+      "email": "heet@gmail.com",
+      "phone": "4567891230",
+      "image": "https://images.alphacoders.com/139/1392299.png",
+      "id": 1772255699159,
+      "status": true,
+      "createdAt": "2026-02-28T05:14:59.159Z"
+    },
+    {
+      "name": "Vansh",
+      "email": "vansh@gmail.com",
+      "phone": "1239874560",
+      "image": "https://images.alphacoders.com/139/1392299.png",
+      "id": 1772255719361,
+      "status": true,
+      "createdAt": "2026-02-28T05:15:19.361Z"
+    },
+    {
+      "name": "vivek",
+      "email": "vivek@gmail.com",
+      "phone": "7412589630",
+      "image": "https://avatarfiles.alphacoders.com/371/371697.png",
+      "id": 1772255774357,
+      "status": false,
+      "createdAt": "2026-02-28T05:16:14.357Z"
+    }
+  ]
+}
